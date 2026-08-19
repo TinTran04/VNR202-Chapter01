@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "ch3_start",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng III mở ra mạng truyền bá. VNR-09 bước vào một thành phố dữ kiện, nơi báo chí, tác phẩm, lớp huấn luyện và các node tổ chức phát sáng như mạch dẫn. Nhiệm vụ: kết nối tư tưởng với phong trào.",
+      "sceneCode": "C3.start",
+      "next": "ch3_q1"
+    },
+    {
+      "id": "ch3_q1",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Một nhà in ảo rung lên; tiêu đề Le Paria và Hội Liên hiệp Thuộc địa chạy qua các màn hình. Hãy xác định vai trò của tiếng nói báo chí trong mạng cách mạng.",
+      "prompt": "Hội Liên hiệp Thuộc địa và báo Le Paria xuất hiện trong mạng dữ kiện. Vai trò lịch sử của chúng là gì?",
+      "sceneCode": "C3.q1",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tố cáo chủ nghĩa đế quốc, tập hợp tiếng nói các dân tộc thuộc địa và truyền bá tư tưởng cách mạng.",
+          "quality": "best",
+          "feedback": "Chính xác. Tài liệu nêu Nguyễn Ái Quốc dùng báo chí và tổ chức để tố cáo chủ nghĩa đế quốc và truyền bá tư tưởng cách mạng.",
+          "consequence": "ch3_q2",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Góp phần đưa nhận thức mới đến phong trào yêu nước và công nhân.",
+          "quality": "partial",
+          "feedback": "Đúng một phần, nhưng cần nêu rõ nội dung đấu tranh: vạch trần chủ nghĩa đế quốc và liên kết vấn đề thuộc địa.",
+          "consequence": "ch3_q2",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Chỉ là hoạt động văn chương cá nhân, không liên quan đến cách mạng.",
+          "quality": "wrong",
+          "feedback": "Sai. Đây là bộ phận của quá trình truyền bá tư tưởng cách mạng và tố cáo chủ nghĩa thực dân.",
+          "consequence": "ch3_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Là tổ chức của thực dân Pháp dùng để duy trì cai trị thuộc địa.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Hội Liên hiệp Thuộc địa và Le Paria đứng về phía các dân tộc bị áp bức, không phải công cụ thực dân.",
+          "consequence": "ch3_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch3_q2",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Cuốn Đường Cách Mệnh được đặt lên lõi sáng trung tâm. Mỗi trang sách là một module lý luận, nhưng hệ thống chỉ mở khóa nếu bạn xác thực đúng nội dung cốt lõi.",
+      "prompt": "Tác phẩm Đường Cách Mệnh được đưa vào lõi dữ kiện. Nội dung nào phản ánh đúng vai trò của tác phẩm?",
+      "sceneCode": "C3.q2",
+      "options": [
+        {
+          "key": "A",
+          "label": "Chuẩn bị về lý luận, nêu rõ bản chất cách mạng, lực lượng công - nông và phương pháp đấu tranh.",
+          "quality": "best",
+          "feedback": "Dữ kiện ổn định. File gốc khẳng định Đường Cách Mệnh tập hợp bài giảng, chuẩn bị về lý luận và phương pháp cho cách mạng Việt Nam.",
+          "consequence": "ch3_q3",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Tổng hợp kinh nghiệm cách mạng thế giới để vận dụng vào Việt Nam.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Câu này đúng hướng, nhưng thiếu nhấn mạnh về lực lượng, tổ chức và phương pháp đấu tranh.",
+          "consequence": "ch3_q3",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Khuyên cách mạng Việt Nam sao chép nguyên mẫu cách mạng tư sản phương Tây.",
+          "quality": "wrong",
+          "feedback": "Sai lệch. Tài liệu nhấn mạnh con đường cách mạng vô sản và vận dụng sáng tạo, không sao chép cách mạng tư sản.",
+          "consequence": "ch3_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Cho rằng chỉ cần lòng yêu nước tự phát, không cần tổ chức lãnh đạo.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Một nội dung quan trọng của giai đoạn này là chuẩn bị tổ chức và cần một chính đảng cách mạng.",
+          "consequence": "ch3_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch3_q3",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Các node Thanh Niên, lớp huấn luyện và phong trào vô sản hóa kết thành một luồng tín hiệu. VNR-09 cần nối chúng vào quá trình chuẩn bị cho sự ra đời của Đảng.",
+      "prompt": "Năm 1925, Hội Việt Nam Cách mạng Thanh niên được thành lập, báo Thanh Niên ra đời và chủ trương vô sản hóa được thực hiện. Đâu là kết nối đúng?",
+      "sceneCode": "C3.q3",
+      "options": [
+        {
+          "key": "A",
+          "label": "Đây là quá trình chuẩn bị tư tưởng, chính trị và tổ chức, đào tạo cán bộ và đưa lý luận vào phong trào.",
+          "quality": "best",
+          "feedback": "Chính xác. Tài liệu nhấn mạnh Hội là tổ chức tiền thân, mở lớp huấn luyện, ra báo Thanh Niên và vô sản hóa để rèn luyện, tuyên truyền.",
+          "consequence": "ch3_summary",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Các hoạt động này góp phần truyền bá chủ nghĩa Mác - Lênin vào Việt Nam.",
+          "quality": "partial",
+          "feedback": "Đúng nhưng chưa đủ. Cần gắn thêm vai trò đào tạo cán bộ, chuẩn bị tổ chức và kết nối phong trào công nhân với phong trào yêu nước.",
+          "consequence": "ch3_summary",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Hội chỉ là nhóm học tập nhỏ, không tác động đến sự ra đời của Đảng.",
+          "quality": "wrong",
+          "feedback": "Sai. Hội Việt Nam Cách mạng Thanh niên là một tổ chức tiền thân quan trọng cho sự ra đời của Đảng.",
+          "consequence": "ch3_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Vô sản hóa là chủ trương đưa phong trào cách mạng tách khỏi công nhân.",
+          "quality": "wrong",
+          "feedback": "Ngược với tài liệu. Vô sản hóa đưa cán bộ vào nhà máy, hầm mỏ để rèn luyện và tuyên truyền trong công nhân.",
+          "consequence": "ch3_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch3_summary",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng III ổn định. Các node báo chí, lý luận, huấn luyện và tổ chức đã nối thành mạng truyền bá cách mạng.",
+      "sceneCode": "C3.summary",
+      "next": "next_chapter"
+    }
+  ]
+}

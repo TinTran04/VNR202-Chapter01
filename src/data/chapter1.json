@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "ch1_start",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng I mở ra: Khe Nứt Thuộc Địa. VNR-09 đặt chân vào kho tư liệu bị khóa chặt dưới nền thuộc địa; bản đồ Đông Dương nứt ra thành nhiều lớp dữ kiện. Nhiệm vụ: tìm điểm gây khủng hoảng đường lối cứu nước.",
+      "sceneCode": "C1.start",
+      "next": "ch1_q1"
+    },
+    {
+      "id": "ch1_q1",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Trong hầm lưu trữ, một bản đồ xã hội Việt Nam thời thuộc địa hiện lên màu đỏ. LIA cần bạn xác định mâu thuẫn trung tâm để mở khóa lớp dữ kiện đầu tiên.",
+      "prompt": "Dữ kiện đầu tiên ghi lại việc Pháp xâm lược và thiết lập chế độ cai trị ở Việt Nam. Mâu thuẫn nào trở thành trung tâm trong xã hội Việt Nam thời thuộc địa?",
+      "sceneCode": "C1.q1",
+      "options": [
+        {
+          "key": "A",
+          "label": "Mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân Pháp và phong kiến phản động ngày càng gay gắt.",
+          "quality": "best",
+          "feedback": "Chính xác. File gốc nhấn mạnh mâu thuẫn dân tộc với thực dân Pháp và phong kiến phản động là mâu thuẫn chủ yếu, đặt ra yêu cầu về đường lối và lực lượng mới.",
+          "consequence": "ch1_q2",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Mâu thuẫn trong xã hội có nhiều mặt, nổi bật là vấn đề dân tộc và độc lập.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Cách nói này đúng hướng, nhưng cần nêu rõ đối tượng mâu thuẫn chính là thực dân Pháp cùng hệ thống phong kiến phản động.",
+          "consequence": "ch1_q2",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Mâu thuẫn chính là giữa các phong trào yêu nước với nhau.",
+          "quality": "wrong",
+          "feedback": "Sai lệch. Các phong trào có khuynh hướng khác nhau, nhưng đó không phải mâu thuẫn chủ yếu của xã hội Việt Nam thời thuộc địa.",
+          "consequence": "ch1_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Mâu thuẫn chính chỉ là giữa nông dân và địa chủ, không liên quan đến vấn đề dân tộc.",
+          "quality": "wrong",
+          "feedback": "Không đúng trọng tâm. Mâu thuẫn giai cấp tồn tại, nhưng tài liệu đặt vấn đề dân tộc và ách thống trị thực dân lên hàng cấp thiết.",
+          "consequence": "ch1_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch1_q2",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Các mảnh tư liệu Cần Vương và Yên Thế bay quanh cổng. Hệ thống không phủ nhận lòng yêu nước, nhưng đang hỏi vì sao ngọn cờ cũ không thể đưa dòng thời gian tới thắng lợi.",
+      "prompt": "Dữ kiện về Cần Vương và Yên Thế bị nhiễm đỏ. Nhận định nào xác thực đúng giá trị và giới hạn của khuynh hướng phong kiến?",
+      "sceneCode": "C1.q2",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cần Vương và Yên Thế thể hiện tinh thần yêu nước, nhưng ngọn cờ phong kiến không còn đủ khả năng lãnh đạo thắng lợi.",
+          "quality": "best",
+          "feedback": "Dữ kiện ổn định. Tài liệu nêu rõ các phong trào này biểu hiện ý chí chống Pháp mạnh mẽ nhưng bị giới hạn bởi khuynh hướng phong kiến.",
+          "consequence": "ch1_q3",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Các phong trào này rất kiên cường nhưng chưa tạo được một đường lối mới trên phạm vi cả nước.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Câu này nhìn thấy giới hạn, nhưng chưa chỉ rõ bản chất giới hạn là ngọn cờ và cốt cách phong kiến.",
+          "consequence": "ch1_q3",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Các phong trào này thất bại nên không có giá trị lịch sử nào.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Thất bại không xóa bỏ tinh thần yêu nước và vai trò cổ vũ đấu tranh của các phong trào.",
+          "consequence": "ch1_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Cần Vương và Yên Thế đã tìm thấy con đường cách mạng vô sản.",
+          "quality": "wrong",
+          "feedback": "Sai mốc thời gian. Con đường cách mạng vô sản chỉ được Nguyễn Ái Quốc tìm thấy sau quá trình đến với chủ nghĩa Mác - Lênin năm 1920.",
+          "consequence": "ch1_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch1_q3",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Các phong trào cũ tắt dần như đèn tín hiệu. VNR-09 phải rút ra kết luận cuối cùng của chương: thiếu điều gì để lịch sử bước sang một con đường mới.",
+      "prompt": "Các phong trào theo khuynh hướng phong kiến và dân chủ tư sản lần lượt đứt tín hiệu. Đâu là kết luận đúng về khủng hoảng đường lối cứu nước?",
+      "sceneCode": "C1.q3",
+      "options": [
+        {
+          "key": "A",
+          "label": "Việt Nam có tinh thần yêu nước, nhưng thiếu đường lối đúng và một tổ chức cách mạng đủ sức lãnh đạo.",
+          "quality": "best",
+          "feedback": "Chính xác. Tài liệu kết luận khủng hoảng không nằm ở việc thiếu lòng yêu nước, mà ở việc chưa có đường lối và tổ chức tiên phong phù hợp.",
+          "consequence": "ch1_summary",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Các phong trào thất bại vì chưa có phương pháp, lực lượng và tổ chức đủ mạnh.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Đây là một phần nguyên nhân, nhưng kết luận trung tâm phải gắn với khủng hoảng về đường lối cứu nước.",
+          "consequence": "ch1_summary",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Nhân dân Việt Nam thiếu tinh thần đấu tranh nên không thể thắng lợi.",
+          "quality": "wrong",
+          "feedback": "Sai. Tài liệu khẳng định tinh thần yêu nước bền bỉ và mạnh mẽ; vấn đề là thiếu đường lối đúng và tổ chức lãnh đạo.",
+          "consequence": "ch1_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Chỉ cần lặp lại các phương pháp cũ, cách mạng sẽ tự động thành công.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện cao. Chính thực tiễn thất bại cho thấy không thể lặp lại con đường cũ mà cần một phương hướng mới.",
+          "consequence": "ch1_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch1_summary",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng I ổn định. Dòng thời gian xác nhận: từ thuộc địa và thất bại của các con đường cũ, lịch sử đặt ra yêu cầu tìm đường lối mới và tổ chức tiên phong.",
+      "sceneCode": "C1.summary",
+      "next": "next_chapter"
+    }
+  ]
+}

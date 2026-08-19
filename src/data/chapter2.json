@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "ch2_start",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng II kích hoạt: Hải Trình 1911. Mặt nước mở ra dưới chân VNR-09, con tàu rời Bến Nhà Rồng và những điểm sáng phương Tây xếp thành một hành trình dài. Nhiệm vụ: theo dấu quá trình tìm thấy con đường cách mạng vô sản.",
+      "sceneCode": "C2.start",
+      "next": "ch2_q1"
+    },
+    {
+      "id": "ch2_q1",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Sóng dữ kiện đưa VNR-09 về ngày 5/6/1911. Trên màn hình, mũi tàu hướng ra biển lớn, con đường cứu nước cũ không còn đủ khả năng trả lời.",
+      "prompt": "Ngày 5/6/1911, Nguyễn Ái Quốc rời Cảng Nhà Rồng. Ý nghĩa đúng nhất của mốc này trong dòng thời gian là gì?",
+      "sceneCode": "C2.q1",
+      "options": [
+        {
+          "key": "A",
+          "label": "Mở đầu hành trình tìm đường cứu nước bằng tư duy độc lập, đi sang phương Tây để hiểu bản chất các nước đế quốc.",
+          "quality": "best",
+          "feedback": "Dữ kiện sáng rõ. Tài liệu nhấn mạnh khác với nhiều tiền bối, Người chọn sang phương Tây để tìm hiểu bản chất đế quốc và con đường giải phóng dân tộc.",
+          "consequence": "ch2_q2",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Đây là mốc quan trọng thể hiện quyết tâm ra nước ngoài tìm lời giải cho dân tộc.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Câu này đúng nhưng thiếu điểm khác biệt quan trọng: hướng sang phương Tây và cách tiếp cận bằng trải nghiệm thực tiễn.",
+          "consequence": "ch2_q2",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Đây chỉ là chuyến đi kiếm sống cá nhân, tách rời mục tiêu cứu nước.",
+          "quality": "wrong",
+          "feedback": "Sai lệch. File gốc gắn sự kiện ra đi với mục tiêu tìm con đường giải phóng dân tộc.",
+          "consequence": "ch2_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Năm 1911, Nguyễn Ái Quốc đã xác định đầy đủ con đường cách mạng vô sản.",
+          "quality": "wrong",
+          "feedback": "Sai mốc. Con đường cách mạng vô sản được xác định sau bước ngoặt tiếp cận Luận cương Lênin và Đại hội Tours năm 1920.",
+          "consequence": "ch2_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch2_q2",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Điểm Versailles năm 1919 sáng lên rồi bị lớp sương đế quốc che phủ. Bản Yêu sách vang lại như một tín hiệu chính nghĩa cần được giải mã đúng bài học.",
+      "prompt": "Năm 1919, Bản Yêu sách của nhân dân An Nam được gửi tới Hội nghị Versailles. Bài học nào cần được xác thực?",
+      "sceneCode": "C2.q2",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tiếng nói chính nghĩa được đưa ra quốc tế, đồng thời cho thấy không thể trông chờ vào các nước đế quốc.",
+          "quality": "best",
+          "feedback": "Chính xác. Dữ kiện 1919 vừa khẳng định tiếng nói yêu nước, vừa làm rõ bài học phải dựa vào lực lượng của chính mình.",
+          "consequence": "ch2_q3",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Bản Yêu sách là tiếng nói chính nghĩa của người Việt Nam yêu nước trên diễn đàn quốc tế.",
+          "quality": "partial",
+          "feedback": "Đúng nhưng thiếu. Cần gắn ý nghĩa đó với bài học tự lực giải phóng dân tộc sau khi các nước đế quốc không đáp ứng yêu cầu.",
+          "consequence": "ch2_q3",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Chỉ cần gửi kiến nghị thì các nước đế quốc sẽ trao độc lập cho Việt Nam.",
+          "quality": "wrong",
+          "feedback": "Sai. Chính sự không được chấp nhận của yêu sách cho thấy không thể ảo tưởng vào các cường quốc đế quốc.",
+          "consequence": "ch2_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Bản Yêu sách không có ý nghĩa vì không đem lại kết quả trực tiếp.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Sự kiện vẫn có ý nghĩa lớn về tiếng nói chính nghĩa và nhận thức chính trị.",
+          "consequence": "ch2_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch2_q3",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Trang Luận cương Lênin mở ra giữa biển ánh sáng, tiếp theo là Đại hội Tours. Dòng thời gian đòi bạn xác nhận bước chuyển biến về chất của Nguyễn Ái Quốc.",
+      "prompt": "Tháng 7/1920, Nguyễn Ái Quốc đọc Luận cương của Lênin; tháng 12/1920 tham gia Đại hội Tours. Đâu là xác thực đúng nhất?",
+      "sceneCode": "C2.q3",
+      "options": [
+        {
+          "key": "A",
+          "label": "Đây là bước chuyển từ người yêu nước thành chiến sĩ cộng sản, tìm thấy con đường giải phóng dân tộc theo cách mạng vô sản.",
+          "quality": "best",
+          "feedback": "Dữ kiện ổn định. Tài liệu gọi đây là bước chuyển biến về chất, xác định con đường cách mạng vô sản cho sự nghiệp giải phóng dân tộc.",
+          "consequence": "ch2_summary",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Đây là bước ngoặt lý luận quan trọng trong quá trình chuyển biến nhận thức.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Cần nói rõ nội dung bước ngoặt: đến với chủ nghĩa Mác - Lênin và con đường cách mạng vô sản.",
+          "consequence": "ch2_summary",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Đây chỉ là việc đọc một tài liệu tham khảo, không ảnh hưởng đến đường lối cứu nước.",
+          "quality": "wrong",
+          "feedback": "Sai. Luận cương Lênin đã giải đáp vấn đề con đường giải phóng dân tộc.",
+          "consequence": "ch2_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Sau năm 1920, mục tiêu độc lập dân tộc bị từ bỏ.",
+          "quality": "wrong",
+          "feedback": "Nhiễu nghiêm trọng. Mục tiêu độc lập dân tộc không bị từ bỏ; nó được gắn với lập trường cách mạng vô sản.",
+          "consequence": "ch2_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch2_summary",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng II ổn định. Dòng thời gian xác nhận hành trình 1911-1920: từ tìm đường bằng trải nghiệm thực tiễn đến bước ngoặt Mác - Lênin và Đại hội Tours.",
+      "sceneCode": "C2.summary",
+      "next": "next_chapter"
+    }
+  ]
+}

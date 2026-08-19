@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "ch4_start",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng IV kích hoạt: Nút Hợp Nhất 1930. VNR-09 vào phòng chỉ huy Cửu Long, nơi ba luồng năng lượng cộng sản đang lệch pha. Nhiệm vụ: hợp nhất chúng thành một trục lãnh đạo duy nhất.",
+      "sceneCode": "C4.start",
+      "next": "ch4_q1"
+    },
+    {
+      "id": "ch4_q1",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Ba cột tín hiệu năm 1929 xoay quanh bàn điều khiển. Chúng chứng minh phong trào phát triển, nhưng nếu để phân tán, cổng thời gian sẽ đứt mạch.",
+      "prompt": "Cuối năm 1929, ba tổ chức cộng sản xuất hiện. Vì sao dòng thời gian báo động nguy cơ chia rẽ?",
+      "sceneCode": "C4.q1",
+      "options": [
+        {
+          "key": "A",
+          "label": "Phong trào phát triển mạnh nhưng các tổ chức cộng sản hoạt động phân tán, thiếu thống nhất.",
+          "quality": "best",
+          "feedback": "Chính xác. Tài liệu nêu sự ra đời của ba tổ chức cộng sản là kết quả phát triển, đồng thời tạo yêu cầu hợp nhất để tránh chia rẽ phong trào.",
+          "consequence": "ch4_q2",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Sự xuất hiện của nhiều tổ chức cho thấy cần có một đầu mối lãnh đạo thống nhất.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Câu này đúng hướng nhưng thiếu nguyên nhân cụ thể: hoạt động phân tán và thiếu thống nhất trong phong trào.",
+          "consequence": "ch4_q2",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Ba tổ chức cộng sản ra đời làm phong trào yêu nước chấm dứt hoàn toàn.",
+          "quality": "wrong",
+          "feedback": "Sai. Đây là dấu hiệu phong trào phát triển, vấn đề là cần hợp nhất để tránh phân tán.",
+          "consequence": "ch4_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Nguy cơ chia rẽ xuất hiện vì các tổ chức này không liên quan đến cách mạng Việt Nam.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Ba tổ chức cộng sản đều nằm trong quá trình phát triển của phong trào cách mạng Việt Nam.",
+          "consequence": "ch4_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch4_q2",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Phòng họp Cửu Long hiện lên trên nền Hồng Kông. Ở trung tâm, một ghế chủ trì còn trống; dòng thời gian đòi bạn gắn đúng vai trò của Nguyễn Ái Quốc vào sự kiện.",
+      "prompt": "Từ ngày 6/1 đến 7/2/1930, Hội nghị hợp nhất diễn ra ở Cửu Long, Hồng Kông. Vai trò của Nguyễn Ái Quốc trong sự kiện này là gì?",
+      "sceneCode": "C4.q2",
+      "options": [
+        {
+          "key": "A",
+          "label": "Với tư cách phái viên Quốc tế Cộng sản, Nguyễn Ái Quốc chủ trì việc hợp nhất các tổ chức cộng sản thành một Đảng duy nhất.",
+          "quality": "best",
+          "feedback": "Dữ kiện ổn định. File gốc nêu rõ Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất và thống nhất thành lập Đảng Cộng sản Việt Nam.",
+          "consequence": "ch4_q3",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Nguyễn Ái Quốc góp phần điều hòa và định hướng việc hợp nhất phong trào cộng sản.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Cần nêu rõ vai trò chủ trì hội nghị và tư cách phái viên của Quốc tế Cộng sản.",
+          "consequence": "ch4_q3",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Nguyễn Ái Quốc không tham gia Hội nghị hợp nhất.",
+          "quality": "wrong",
+          "feedback": "Sai. Tài liệu khẳng định Nguyễn Ái Quốc chủ trì hội nghị.",
+          "consequence": "ch4_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Hội nghị hợp nhất diễn ra để giải tán tất cả các tổ chức cách mạng mà không thành lập Đảng.",
+          "quality": "wrong",
+          "feedback": "Sai lệch. Kết quả hội nghị là thống nhất thành lập một Đảng duy nhất: Đảng Cộng sản Việt Nam.",
+          "consequence": "ch4_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch4_q3",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Hai mảnh văn kiện đầu tiên được giải mã từng dòng. Nếu xác thực đúng ý nghĩa của Đảng và Cương lĩnh, trục thời gian sẽ hết trạng thái khủng hoảng.",
+      "prompt": "Các mảnh 'Chánh cương vắn tắt' và 'Sách lược vắn tắt' được giải mã. Ý nghĩa của Đảng và Cương lĩnh chính trị đầu tiên là gì?",
+      "sceneCode": "C4.q3",
+      "options": [
+        {
+          "key": "A",
+          "label": "Chấm dứt khủng hoảng về đường lối cứu nước và tổ chức lãnh đạo, đưa cách mạng Việt Nam sang bước ngoặt mới.",
+          "quality": "best",
+          "feedback": "Chính xác. Tài liệu khẳng định sự ra đời của Đảng và Cương lĩnh đầu tiên kết thúc thời kỳ bế tắc về đường lối và lãnh đạo.",
+          "consequence": "ch4_summary",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Thống nhất tổ chức và xác định một đường lối cách mạng cho Việt Nam.",
+          "quality": "partial",
+          "feedback": "Đúng nhưng chưa đủ. Cần nhấn mạnh ý nghĩa chấm dứt khủng hoảng đường lối cứu nước và tổ chức lãnh đạo.",
+          "consequence": "ch4_summary",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Đánh dấu việc cách mạng Việt Nam quay lại hoàn toàn con đường phong kiến.",
+          "quality": "wrong",
+          "feedback": "Sai. Cương lĩnh đầu tiên đặt cách mạng Việt Nam trong quỹ đạo cách mạng vô sản, không phải quay lại phong kiến.",
+          "consequence": "ch4_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Chỉ là sự kiện tổ chức nội bộ, không liên quan đến đường lối cứu nước.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Sự kiện này gắn trực tiếp với việc xác lập đường lối và tổ chức lãnh đạo của cách mạng Việt Nam.",
+          "consequence": "ch4_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch4_summary",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng IV ổn định. Ba luồng phân tán đã hợp nhất thành lõi thời gian trung tâm: Đảng Cộng sản Việt Nam và Cương lĩnh chính trị đầu tiên.",
+      "sceneCode": "C4.summary",
+      "next": "next_chapter"
+    }
+  ]
+}

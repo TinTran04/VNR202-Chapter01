@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "ch5_start",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng V mở ở chế độ cao trào: Thời Cơ Tháng Tám. VNR-09 đứng trước bản đồ Việt Nam rực sáng, các điểm khởi nghĩa lan nhanh từ Bắc vào Nam. Nhiệm vụ cuối: xác thực thời cơ và ý nghĩa của độc lập.",
+      "sceneCode": "C5.start",
+      "next": "ch5_q1"
+    },
+    {
+      "id": "ch5_q1",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Trước mặt bạn, ba lớp phong trào 1930-1931, 1936-1939 và 1939-1945 chồng lên nhau như những tầng lực lượng. Cần xác định vai trò lãnh đạo trong quá trình chuẩn bị.",
+      "prompt": "Trong giai đoạn 1930-1945, đâu là nhận định đúng về sự lãnh đạo của Đảng trong quá trình chuẩn bị giành chính quyền?",
+      "sceneCode": "C5.q1",
+      "options": [
+        {
+          "key": "A",
+          "label": "Đảng trải qua các phong trào 1930-1931, 1936-1939, 1939-1945 và đặt nhiệm vụ giải phóng dân tộc lên hàng đầu khi thời cơ đến.",
+          "quality": "best",
+          "feedback": "Dữ kiện ổn định. Tài liệu nêu các phong trào này rèn luyện lực lượng, mở rộng mặt trận và chuẩn bị cho Tổng khởi nghĩa.",
+          "consequence": "ch5_q2",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Đảng đã xây dựng lực lượng và mặt trận để chuẩn bị cho Cách mạng Tháng Tám.",
+          "quality": "partial",
+          "feedback": "Gần đúng. Câu này đúng nhưng còn thiếu mạch phát triển qua ba giai đoạn phong trào và việc ưu tiên giải phóng dân tộc.",
+          "consequence": "ch5_q2",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Từ 1930 đến 1945, Đảng không có vai trò đáng kể nào trong phong trào cách mạng.",
+          "quality": "wrong",
+          "feedback": "Sai. Tài liệu khẳng định Đảng lãnh đạo đấu tranh, xây dựng lực lượng và chuẩn bị thời cơ.",
+          "consequence": "ch5_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Đảng chỉ tập trung đòi độc lập từ các nước đế quốc, không xây dựng lực lượng trong nước.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Quá trình 1930-1945 gắn với xây dựng lực lượng, mặt trận và kết hợp đấu tranh chính trị với vũ trang.",
+          "consequence": "ch5_q2",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch5_q2",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Ngày 15/8/1945 vang lên như hồi chuông ngắn. Bộ máy cai trị rung chuyển, nhưng cửa sổ thời cơ sẽ đóng rất nhanh nếu không có lệnh hành động kịp thời.",
+      "prompt": "Nhật đầu hàng Đồng minh ngày 15/8/1945. Vì sao đây là thời cơ quyết định cho Tổng khởi nghĩa?",
+      "sceneCode": "C5.q2",
+      "options": [
+        {
+          "key": "A",
+          "label": "Bộ máy cai trị rung chuyển, thời cơ ngắn mở ra và Đảng kịp thời phát lệnh Tổng khởi nghĩa trên cả nước.",
+          "quality": "best",
+          "feedback": "Chính xác. Tài liệu gọi đây là thời cơ ngàn năm có một; Đảng phát lệnh Tổng khởi nghĩa và chính quyền lần lượt về tay nhân dân.",
+          "consequence": "ch5_q3",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Nhật đầu hàng tạo điều kiện thuận lợi để phong trào cách mạng bùng lên mạnh mẽ.",
+          "quality": "partial",
+          "feedback": "Đúng nhưng thiếu yếu tố quyết định: sự lãnh đạo kịp thời, lệnh Tổng khởi nghĩa và việc chớp đúng thời cơ.",
+          "consequence": "ch5_q3",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Sau khi Nhật đầu hàng, cách mạng không cần hành động vì độc lập tự động được trao.",
+          "quality": "wrong",
+          "feedback": "Sai. Thời cơ chỉ trở thành thắng lợi khi Đảng và nhân dân kịp thời Tổng khởi nghĩa giành chính quyền.",
+          "consequence": "ch5_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Tổng khởi nghĩa chỉ diễn ra ở một địa phương nhỏ và không lan rộng cả nước.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Tài liệu ghi khởi nghĩa lan rộng cả nước: Hà Nội, Huế, Sài Gòn và nhiều địa phương khác.",
+          "consequence": "ch5_q3",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch5_q3",
+      "type": "choice",
+      "speaker": "LIA",
+      "narration": "Cổng cuối đưa VNR-09 tới quảng trường Ba Đình ngày 2/9/1945. Tất cả điểm sáng hợp lại, và hệ thống yêu cầu bạn xác thực ý nghĩa sau cùng của Cách mạng Tháng Tám.",
+      "prompt": "Ngày 2/9/1945, Tuyên ngôn Độc lập được đọc tại Ba Đình. Đâu là ý nghĩa và bài học đúng nhất của Cách mạng Tháng Tám?",
+      "sceneCode": "C5.q3",
+      "options": [
+        {
+          "key": "A",
+          "label": "Đập tan ách thống trị thực dân và quân chủ, lập nên nhà nước dân chủ nhân dân, mở kỷ nguyên độc lập dân tộc gắn với chủ nghĩa xã hội.",
+          "quality": "best",
+          "feedback": "Dòng thời gian đã thức tỉnh. Tài liệu nhấn mạnh ý nghĩa lịch sử đó, cùng bài học về đặt giải phóng dân tộc lên hàng đầu, đại đoàn kết và chớp thời cơ.",
+          "consequence": "ch5_summary",
+          "timelineDelta": 10,
+          "evidenceDelta": 120
+        },
+        {
+          "key": "B",
+          "label": "Cách mạng Tháng Tám đưa nhân dân từ thân phận nô lệ thành người làm chủ đất nước.",
+          "quality": "partial",
+          "feedback": "Đúng nhưng chưa đủ. Cần gắn thêm việc lập nhà nước mới, mở kỷ nguyên mới và các bài học lãnh đạo cách mạng.",
+          "consequence": "ch5_summary",
+          "timelineDelta": 4,
+          "evidenceDelta": 60
+        },
+        {
+          "key": "C",
+          "label": "Cách mạng Tháng Tám chỉ thay đổi hình thức chính quyền, không có ý nghĩa với độc lập dân tộc.",
+          "quality": "wrong",
+          "feedback": "Sai nghiêm trọng. Thắng lợi đã đập tan ách đô hộ và khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+          "consequence": "ch5_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        },
+        {
+          "key": "D",
+          "label": "Bài học lớn nhất là không cần xây dựng Đảng và khối đại đoàn kết toàn dân.",
+          "quality": "wrong",
+          "feedback": "Nhiễu dữ kiện. Tài liệu rút ra bài học ngược lại: xây dựng Đảng vững mạnh, đại đoàn kết, kết hợp đấu tranh và chớp thời cơ.",
+          "consequence": "ch5_summary",
+          "timelineDelta": -8,
+          "evidenceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "ch5_summary",
+      "type": "line",
+      "speaker": "Chỉ huy An",
+      "text": "Cổng V ổn định. Các điểm sáng hợp thành ngày 2/9/1945. Nhiệm vụ cuối đã hoàn tất: dòng thời gian lịch sử được xác thực.",
+      "sceneCode": "C5.summary",
+      "next": "true_ending"
+    }
+  ]
+}
